@@ -1,281 +1,370 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <meta
       name="description"
-      content="Douaa Mahdhi - Computer Science Student and Aspiring Full-Stack Developer"
+      content="Douaa Mahdhi, étudiante en Licence Sciences Informatiques à Gabès, à la recherche d'un stage en développement Full-Stack."
+    />
+    <meta name="theme-color" content="#fffafb" />
+
+    <title>Douaa Mahdhi | Portfolio développeuse Full-Stack</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
     />
 
-    <title>Douaa Mahdhi | Developer Portfolio</title>
-
     <link rel="stylesheet" href="css/style.css" />
-
     <script src="js/script.js" defer></script>
   </head>
 
   <body>
+    <a
+      class="skip-link"
+      href="#main"
+      data-fr="Aller au contenu"
+      data-en="Skip to content"
+      >Aller au contenu</a
+    >
+
     <!-- NAVBAR -->
     <header class="header">
-      <nav class="navbar container">
-        <a href="#home" class="logo"> D<span>.</span> </a>
+      <nav class="navbar container" aria-label="Navigation principale">
+        <a href="#home" class="logo" aria-label="Douaa Mahdhi"
+          >Douaa<span>.</span></a
+        >
 
         <button
           class="menu-toggle"
           id="menu-toggle"
-          aria-label="Open navigation"
+          aria-label="Ouvrir le menu"
           aria-expanded="false"
+          aria-controls="nav-links"
         >
           ☰
         </button>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="#home" data-en="Home" data-fr="Accueil">Home</a></li>
-          <li><a href="#about" data-en="About" data-fr="À propos">About</a></li>
           <li>
-            <a href="#skills" data-en="Skills" data-fr="Compétences">Skills</a>
+            <a href="#about" data-fr="À propos" data-en="About">À propos</a>
           </li>
           <li>
-            <a href="#projects" data-en="Projects" data-fr="Projets"
-              >Projects</a
+            <a href="#skills" data-fr="Compétences" data-en="Skills"
+              >Compétences</a
             >
           </li>
           <li>
-            <a href="#education" data-en="Education" data-fr="Formation"
-              >Education</a
+            <a href="#projects" data-fr="Projets" data-en="Projects">Projets</a>
+          </li>
+          <li>
+            <a href="#internship" data-fr="Stage" data-en="Internship">Stage</a>
+          </li>
+          <li>
+            <a href="#education" data-fr="Formation" data-en="Education"
+              >Formation</a
             >
           </li>
           <li>
-            <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+            <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
           </li>
         </ul>
 
-        <button id="language-toggle" class="language-btn">FR</button>
+        <button
+          id="language-toggle"
+          class="language-btn"
+          aria-label="Switch to English"
+        >
+          EN
+        </button>
       </nav>
     </header>
 
-    <main>
+    <main id="main">
       <!-- HERO -->
       <section class="hero container" id="home">
         <div class="hero-content">
-          <p class="intro">
-            <span class="status-dot"></span>
-            <span
-              data-en="Welcome to my portfolio"
-              data-fr="Bienvenue sur mon portfolio"
-            >
-              Welcome to my portfolio
-            </span>
+          <p
+            class="intro"
+            data-fr="Étudiante en informatique à Gabès"
+            data-en="Computer science student in Gabès"
+          >
+            Étudiante en informatique à Gabès
           </p>
 
-          <h1>
-            <span data-en="Hello, I'm" data-fr="Bonjour, je suis">
-              Hello, I'm
-            </span>
-            <span class="gradient-text">Douaa Mahdhi</span>
-          </h1>
+          <h1>Douaa Mahdhi</h1>
 
           <h2
-            data-en="Aspiring Full-Stack Developer"
             data-fr="Future développeuse Full-Stack"
+            data-en="Aspiring Full-Stack Developer"
           >
-            Aspiring Full-Stack Developer
+            Future développeuse Full-Stack
           </h2>
 
           <p
             class="hero-description"
-            data-en="I'm a Computer Science student passionate about web development, programming and building useful digital solutions."
-            data-fr="Je suis étudiante en informatique, passionnée par le développement web, la programmation et la création de solutions numériques utiles."
+            data-fr="Étudiante en Licence Sciences Informatiques, je crée des sites web et des applications pour apprendre, résoudre des problèmes et progresser à chaque projet."
+            data-en="I'm a Computer Science student building websites and applications to learn, solve problems and grow with every project."
           >
-            I'm a Computer Science student passionate about web development,
-            programming and building useful digital solutions.
+            Étudiante en Licence Sciences Informatiques, je crée des sites web
+            et des applications pour apprendre, résoudre des problèmes et
+            progresser à chaque projet.
           </p>
 
           <div class="hero-buttons">
             <a
               href="#projects"
               class="btn btn-primary"
-              data-en="Explore My Projects"
-              data-fr="Découvrir mes projets"
+              data-fr="Voir mes projets"
+              data-en="View my projects"
             >
-              Explore My Projects
+              Voir mes projets
             </a>
 
             <a
-              href="#contact"
+              href="cv/Douaa-Mahdhi-CV.pdf"
               class="btn btn-outline"
-              data-en="Contact Me"
-              data-fr="Me contacter"
+              download
+              data-fr="Télécharger mon CV"
+              data-en="Download my CV"
             >
-              Contact Me
+              Télécharger mon CV
             </a>
           </div>
 
-          <div class="social-links">
-            <a
-              href="https://github.com/Douaa-mh"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub ↗
-            </a>
-
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn ↗
-            </a>
-          </div>
+          <p
+            class="availability"
+            data-fr="Disponible dès maintenant pour un stage d'un mois."
+            data-en="Available right now for a one-month internship."
+          >
+            Disponible dès maintenant pour un stage d'un mois.
+          </p>
         </div>
 
-        <div class="hero-card">
-          <div class="avatar">DM</div>
+        <aside class="hero-card" aria-label="Profil">
+          <div class="avatar">
+            <span aria-hidden="true">DM</span>
+            <!-- Ajoute ta photo dans images/douaa.jpg : elle remplacera automatiquement les initiales -->
+            <img
+              src="images/douaa.jpg"
+              alt="Portrait de Douaa Mahdhi"
+              onerror="this.remove()"
+            />
+          </div>
           <h3>Douaa Mahdhi</h3>
           <p
-            data-en="Computer Science Student"
-            data-fr="Étudiante en informatique"
+            data-fr="Licence 1 en Sciences Informatiques"
+            data-en="Bachelor's, 1st year, Computer Science"
           >
-            Computer Science Student
+            Licence 1 en Sciences Informatiques
           </p>
           <div class="card-line"></div>
-          <p class="card-location">📍 Gabès, Tunisia</p>
-          <p class="card-interest">💻 Full-Stack Development</p>
-        </div>
+          <ul class="card-facts">
+            <li data-fr="Gabès, Tunisie" data-en="Gabès, Tunisia">
+              Gabès, Tunisie
+            </li>
+            <li
+              data-fr="Développement Full-Stack"
+              data-en="Full-Stack development"
+            >
+              Développement Full-Stack
+            </li>
+            <li
+              data-fr="Arabe, français, anglais"
+              data-en="Arabic, French, English"
+            >
+              Arabe, français, anglais
+            </li>
+          </ul>
+        </aside>
       </section>
 
       <!-- ABOUT -->
       <section class="section container" id="about">
-        <div class="section-heading">
-          <span class="section-number">01 /</span>
-          <h2 data-en="About Me" data-fr="À propos de moi">About Me</h2>
-        </div>
+        <h2 class="section-title" data-fr="À propos" data-en="About me">
+          À propos
+        </h2>
 
         <div class="about-content">
           <div class="about-text">
-            <h3 data-en="A little about me" data-fr="Quelques mots sur moi">
-              A little about me
-            </h3>
-
             <p
+              data-fr="Je m'appelle Douaa Mahdhi. Je suis étudiante en première année de Licence en Sciences Informatiques à la Faculté des Sciences de Gabès, Université de Gabès."
               data-en="My name is Douaa Mahdhi. I'm a first-year Computer Science student at the Faculty of Sciences of Gabès, University of Gabès."
-              data-fr="Je m'appelle Douaa Mahdhi. Je suis étudiante en première année de licence en informatique à la Faculté des Sciences de Gabès, Université de Gabès."
             >
-              My name is Douaa Mahdhi. I'm a first-year Computer Science student
-              at the Faculty of Sciences of Gabès, University of Gabès.
+              Je m'appelle Douaa Mahdhi. Je suis étudiante en première année de
+              Licence en Sciences Informatiques à la Faculté des Sciences de
+              Gabès, Université de Gabès.
             </p>
 
             <p
-              data-en="I'm interested in Full-Stack Development and continuously improving my programming and problem-solving skills through practical projects."
-              data-fr="Je m'intéresse au développement Full-Stack et j'améliore continuellement mes compétences en programmation et en résolution de problèmes grâce à des projets pratiques."
+              data-fr="J'ai choisi l'informatique par passion pour les nouvelles technologies. J'aime apprendre à programmer, résoudre des problèmes et créer des applications et des sites web."
+              data-en="I chose computer science out of a passion for new technologies. I enjoy learning to program, solving problems and building applications and websites."
             >
-              I'm interested in Full-Stack Development and continuously
-              improving my programming and problem-solving skills through
-              practical projects.
+              J'ai choisi l'informatique par passion pour les nouvelles
+              technologies. J'aime apprendre à programmer, résoudre des
+              problèmes et créer des applications et des sites web.
+            </p>
+
+            <p
+              data-fr="Mon but : améliorer mes compétences en continu, découvrir de nouvelles technologies et devenir une développeuse Full-Stack professionnelle."
+              data-en="My goal: keep improving my skills, discover new technologies and become a professional Full-Stack developer."
+            >
+              Mon but : améliorer mes compétences en continu, découvrir de
+              nouvelles technologies et devenir une développeuse Full-Stack
+              professionnelle.
             </p>
           </div>
 
-          <div class="about-info">
-            <div class="info-item">
-              <span>🎓</span>
-              <div>
-                <h4 data-en="Education" data-fr="Formation">Education</h4>
-                <p>Licence 1 - Computer Science</p>
-              </div>
+          <dl class="about-info">
+            <div>
+              <dt data-fr="Formation" data-en="Studies">Formation</dt>
+              <dd
+                data-fr="Licence Sciences Informatiques (L1)"
+                data-en="Bachelor's in Computer Science (Year 1)"
+              >
+                Licence Sciences Informatiques (L1)
+              </dd>
             </div>
-
-            <div class="info-item">
-              <span>💻</span>
-              <div>
-                <h4 data-en="Specialization" data-fr="Spécialité">
-                  Specialization
-                </h4>
-                <p>Full-Stack Development</p>
-              </div>
+            <div>
+              <dt data-fr="Domaine visé" data-en="Target field">
+                Domaine visé
+              </dt>
+              <dd
+                data-fr="Développement Full-Stack"
+                data-en="Full-Stack development"
+              >
+                Développement Full-Stack
+              </dd>
             </div>
-
-            <div class="info-item">
-              <span>🚀</span>
-              <div>
-                <h4 data-en="Goal" data-fr="Objectif">Goal</h4>
-                <p
-                  data-en="Learn, build and grow"
-                  data-fr="Apprendre, créer et progresser"
-                >
-                  Learn, build and grow
-                </p>
-              </div>
+            <div>
+              <dt data-fr="Ville" data-en="City">Ville</dt>
+              <dd data-fr="Gabès, Tunisie" data-en="Gabès, Tunisia">
+                Gabès, Tunisie
+              </dd>
             </div>
-          </div>
+          </dl>
         </div>
       </section>
 
       <!-- SKILLS -->
       <section class="section section-alt" id="skills">
         <div class="container">
-          <div class="section-heading">
-            <span class="section-number">02 /</span>
-            <h2 data-en="My Skills" data-fr="Mes compétences">My Skills</h2>
-          </div>
-
+          <h2 class="section-title" data-fr="Compétences" data-en="Skills">
+            Compétences
+          </h2>
           <p
             class="section-description"
-            data-en="Technologies and tools I work with."
-            data-fr="Technologies et outils que j'utilise."
+            data-fr="Les technologies que j'utilise dans mes cours et mes projets, avec mon niveau actuel."
+            data-en="The technologies I use in my courses and projects, with my current level."
           >
-            Technologies and tools I work with.
+            Les technologies que j'utilise dans mes cours et mes projets, avec
+            mon niveau actuel.
           </p>
 
           <div class="skills-grid">
-            <div class="skill-card">
-              <span>🌐</span>
-              <h3>HTML5</h3>
-              <p>Web Structure</p>
+            <div class="skill-group">
+              <h3 data-fr="Développement web" data-en="Web development">
+                Développement web
+              </h3>
+              <ul>
+                <li>
+                  <span>HTML</span>
+                  <span
+                    class="level"
+                    data-fr="Débutante à intermédiaire"
+                    data-en="Beginner to intermediate"
+                    >Débutante à intermédiaire</span
+                  >
+                </li>
+                <li>
+                  <span>CSS</span>
+                  <span
+                    class="level"
+                    data-fr="Débutante à intermédiaire"
+                    data-en="Beginner to intermediate"
+                    >Débutante à intermédiaire</span
+                  >
+                </li>
+                <li>
+                  <span>JavaScript</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+                <li>
+                  <span>PHP</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+              </ul>
             </div>
 
-            <div class="skill-card">
-              <span>🎨</span>
-              <h3>CSS3</h3>
-              <p>Web Design</p>
+            <div class="skill-group">
+              <h3 data-fr="Programmation" data-en="Programming">
+                Programmation
+              </h3>
+              <ul>
+                <li>
+                  <span>Python</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+                <li>
+                  <span>C</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+                <li>
+                  <span data-fr="Algorithmique" data-en="Algorithms"
+                    >Algorithmique</span
+                  >
+                  <span
+                    class="level"
+                    data-fr="Cours universitaire"
+                    data-en="University course"
+                    >Cours universitaire</span
+                  >
+                </li>
+              </ul>
             </div>
 
-            <div class="skill-card">
-              <span>⚡</span>
-              <h3>JavaScript</h3>
-              <p>Web Interactivity</p>
+            <div class="skill-group">
+              <h3 data-fr="Bases de données" data-en="Databases">
+                Bases de données
+              </h3>
+              <ul>
+                <li>
+                  <span>SQL / MySQL</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+              </ul>
             </div>
 
-            <div class="skill-card">
-              <span>🐍</span>
-              <h3>Python</h3>
-              <p>Programming</p>
-            </div>
-
-            <div class="skill-card">
-              <span>💻</span>
-              <h3>C</h3>
-              <p>Programming</p>
-            </div>
-
-            <div class="skill-card">
-              <span>🐘</span>
-              <h3>PHP</h3>
-              <p>Backend Development</p>
-            </div>
-
-            <div class="skill-card">
-              <span>🗄️</span>
-              <h3>SQL / MySQL</h3>
-              <p>Database Management</p>
-            </div>
-
-            <div class="skill-card">
-              <span>🔧</span>
-              <h3>Git & GitHub</h3>
-              <p>Version Control</p>
+            <div class="skill-group">
+              <h3 data-fr="Outils" data-en="Tools">Outils</h3>
+              <ul>
+                <li>
+                  <span>Git</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+                <li>
+                  <span>GitHub</span>
+                  <span class="level" data-fr="Débutante" data-en="Beginner"
+                    >Débutante</span
+                  >
+                </li>
+              </ul>
             </div>
           </div>
         </div>
@@ -283,156 +372,321 @@
 
       <!-- PROJECTS -->
       <section class="section container" id="projects">
-        <div class="section-heading">
-          <span class="section-number">03 /</span>
-          <h2 data-en="My Projects" data-fr="Mes projets">My Projects</h2>
-        </div>
-
+        <h2 class="section-title" data-fr="Projets" data-en="Projects">
+          Projets
+        </h2>
         <p
           class="section-description"
-          data-en="Some projects I have worked on."
-          data-fr="Quelques projets sur lesquels j'ai travaillé."
+          data-fr="Ce que j'ai déjà construit, et ce sur quoi je travaille."
+          data-en="What I've already built, and what I'm working on."
         >
-          Some projects I have worked on.
+          Ce que j'ai déjà construit, et ce sur quoi je travaille.
         </p>
 
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-icon">📚</span>
-              <span class="project-type">01</span>
+        <div class="projects-list">
+          <article class="project">
+            <div class="project-head">
+              <h3>StudyFlow</h3>
+              <p
+                class="project-status"
+                data-fr="Planificateur d'études"
+                data-en="Study planner"
+              >
+                Planificateur d'études
+              </p>
             </div>
 
-            <h3>StudyFlow</h3>
-
-            <p
-              data-en="A student productivity platform designed to organize study tasks, schedules and learning activities."
-              data-fr="Une plateforme de productivité étudiante conçue pour organiser les tâches, les horaires et les activités d'apprentissage."
-            >
-              A student productivity platform designed to organize study tasks,
-              schedules and learning activities.
-            </p>
-
-            <div class="tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
+            <div class="project-body">
+              <p
+                data-fr="Une plateforme web pour les étudiants : organiser ses études, gérer ses tâches et planifier son travail."
+                data-en="A web platform for students to organize their studies, manage tasks and plan their work."
+              >
+                Une plateforme web pour les étudiants : organiser ses études,
+                gérer ses tâches et planifier son travail.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <a
+                href="https://github.com/Douaa-mh/studyflow-planner"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+                data-fr="Voir le code sur GitHub"
+                data-en="View code on GitHub"
+              >
+                Voir le code sur GitHub
+              </a>
             </div>
-
-            <a
-              href="https://github.com/Douaa-mh/studyflow-planner"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link"
-              data-en="View on GitHub ↗"
-              data-fr="Voir sur GitHub ↗"
-            >
-              View on GitHub ↗
-            </a>
           </article>
 
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-icon">💻</span>
-              <span class="project-type">02</span>
+          <article class="project">
+            <div class="project-head">
+              <h3>Dev Portfolio</h3>
+              <p
+                class="project-status"
+                data-fr="En cours de développement"
+                data-en="In progress"
+              >
+                En cours de développement
+              </p>
             </div>
 
-            <h3>Dev Portfolio</h3>
+            <div class="project-body">
+              <p
+                data-fr="Mon portfolio personnel : il présente mon profil, mon parcours académique, mes compétences et mes réalisations. Vous êtes en train de le visiter."
+                data-en="My personal portfolio, presenting my profile, academic background, skills and achievements. You're looking at it right now."
+              >
+                Mon portfolio personnel : il présente mon profil, mon parcours
+                académique, mes compétences et mes réalisations. Vous êtes en
+                train de le visiter.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Git</li>
+                <li>GitHub</li>
+              </ul>
+              <a
+                href="https://github.com/Douaa-mh/dev-portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+                data-fr="Voir le code sur GitHub"
+                data-en="View code on GitHub"
+              >
+                Voir le code sur GitHub
+              </a>
+            </div>
+          </article>
 
-            <p
-              data-en="My personal portfolio website presenting my profile, technical skills and development projects."
-              data-fr="Mon portfolio personnel présentant mon profil, mes compétences techniques et mes projets de développement."
-            >
-              My personal portfolio website presenting my profile, technical
-              skills and development projects.
-            </p>
-
-            <div class="tags">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
+          <article class="project">
+            <div class="project-head">
+              <h3
+                data-fr="Projets universitaires"
+                data-en="University projects"
+              >
+                Projets universitaires
+              </h3>
+              <p
+                class="project-status"
+                data-fr="Travaux de licence"
+                data-en="Coursework"
+              >
+                Travaux de licence
+              </p>
             </div>
 
-            <a
-              href="https://github.com/Douaa-mh/dev-portfolio"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link"
-              data-en="View on GitHub ↗"
-              data-fr="Voir sur GitHub ↗"
-            >
-              View on GitHub ↗
-            </a>
+            <div class="project-body">
+              <p
+                data-fr="Des exercices et mini-projets réalisés pendant ma Licence : programmation en C et en Python, algorithmique, pages web en HTML, CSS et PHP, et gestion de bases de données avec SQL et MySQL."
+                data-en="Exercises and small projects from my degree: programming in C and Python, algorithms, web pages in HTML, CSS and PHP, and database management with SQL and MySQL."
+              >
+                Des exercices et mini-projets réalisés pendant ma Licence :
+                programmation en C et en Python, algorithmique, pages web en
+                HTML, CSS et PHP, et gestion de bases de données avec SQL et
+                MySQL.
+              </p>
+              <ul class="tags" aria-label="Technologies">
+                <li>C</li>
+                <li>Python</li>
+                <li>PHP</li>
+                <li>SQL / MySQL</li>
+              </ul>
+            </div>
           </article>
         </div>
       </section>
 
-      <!-- EDUCATION -->
-      <section class="section section-alt" id="education">
+      <!-- INTERNSHIP -->
+      <section class="section section-alt" id="internship">
         <div class="container">
-          <div class="section-heading">
-            <span class="section-number">04 /</span>
-            <h2 data-en="Education" data-fr="Formation">Education</h2>
+          <h2
+            class="section-title"
+            data-fr="Recherche de stage"
+            data-en="Looking for an internship"
+          >
+            Recherche de stage
+          </h2>
+
+          <div class="internship-box">
+            <p
+              class="internship-goal"
+              data-fr="Je cherche mon premier stage en informatique pour développer mes compétences pratiques, participer à des projets réels et découvrir le fonctionnement d'une entreprise, avec une possibilité d'évolution vers une opportunité professionnelle."
+              data-en="I'm looking for my first computer science internship to build practical skills, take part in real projects and discover how a company works, with the possibility of growing into a professional opportunity."
+            >
+              Je cherche mon premier stage en informatique pour développer mes
+              compétences pratiques, participer à des projets réels et découvrir
+              le fonctionnement d'une entreprise, avec une possibilité
+              d'évolution vers une opportunité professionnelle.
+            </p>
+
+            <dl class="internship-facts">
+              <div>
+                <dt data-fr="Domaine" data-en="Field">Domaine</dt>
+                <dd
+                  data-fr="Développement Full-Stack"
+                  data-en="Full-Stack development"
+                >
+                  Développement Full-Stack
+                </dd>
+              </div>
+              <div>
+                <dt data-fr="Durée" data-en="Duration">Durée</dt>
+                <dd data-fr="1 mois" data-en="1 month">1 mois</dd>
+              </div>
+              <div>
+                <dt data-fr="Disponibilité" data-en="Availability">
+                  Disponibilité
+                </dt>
+                <dd data-fr="Dès que possible" data-en="As soon as possible">
+                  Dès que possible
+                </dd>
+              </div>
+              <div>
+                <dt data-fr="Lieu" data-en="Location">Lieu</dt>
+                <dd
+                  data-fr="Gabès, avec possibilité de déplacement dans d'autres gouvernorats tunisiens"
+                  data-en="Gabès, with the option to travel to other Tunisian governorates"
+                >
+                  Gabès, avec possibilité de déplacement dans d'autres
+                  gouvernorats tunisiens
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section container" id="education">
+        <h2
+          class="section-title"
+          data-fr="Formation et langues"
+          data-en="Education and languages"
+        >
+          Formation et langues
+        </h2>
+
+        <div class="education-grid">
+          <div class="education-item">
+            <p
+              class="education-date"
+              data-fr="2026 à aujourd'hui"
+              data-en="2026 to present"
+            >
+              2026 à aujourd'hui
+            </p>
+            <h3
+              data-fr="Licence en Sciences Informatiques (L1)"
+              data-en="Bachelor's in Computer Science (Year 1)"
+            >
+              Licence en Sciences Informatiques (L1)
+            </h3>
+            <p
+              data-fr="Faculté des Sciences de Gabès"
+              data-en="Faculty of Sciences of Gabès"
+            >
+              Faculté des Sciences de Gabès
+            </p>
+            <p
+              data-fr="Université de Gabès, Tunisie"
+              data-en="University of Gabès, Tunisia"
+            >
+              Université de Gabès, Tunisie
+            </p>
           </div>
 
-          <div class="education-card">
-            <span class="education-icon">🎓</span>
-
-            <div>
-              <span class="education-date">2026 - Present</span>
-
-              <h3
-                data-en="Bachelor's Degree in Computer Science"
-                data-fr="Licence en Informatique"
-              >
-                Bachelor's Degree in Computer Science
-              </h3>
-
-              <p>Faculty of Sciences of Gabès</p>
-              <p>University of Gabès - Tunisia</p>
-            </div>
+          <div class="education-item">
+            <h3 data-fr="Langues" data-en="Languages">Langues</h3>
+            <ul class="languages">
+              <li>
+                <span data-fr="Arabe" data-en="Arabic">Arabe</span>
+                <span class="level" data-fr="Langue maternelle" data-en="Native"
+                  >Langue maternelle</span
+                >
+              </li>
+              <li>
+                <span data-fr="Français" data-en="French">Français</span>
+                <span
+                  class="level"
+                  data-fr="Intermédiaire"
+                  data-en="Intermediate"
+                  >Intermédiaire</span
+                >
+              </li>
+              <li>
+                <span data-fr="Anglais" data-en="English">Anglais</span>
+                <span
+                  class="level"
+                  data-fr="Intermédiaire"
+                  data-en="Intermediate"
+                  >Intermédiaire</span
+                >
+              </li>
+            </ul>
           </div>
         </div>
       </section>
 
       <!-- CONTACT -->
-      <section class="section container" id="contact">
-        <div class="section-heading">
-          <span class="section-number">05 /</span>
-          <h2 data-en="Get In Touch" data-fr="Me contacter">Get In Touch</h2>
-        </div>
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <div class="contact-box">
+            <h2 data-fr="Me contacter" data-en="Get in touch">Me contacter</h2>
 
-        <div class="contact-box">
-          <h3 data-en="Let's work together!" data-fr="Travaillons ensemble !">
-            Let's work together!
-          </h3>
-
-          <p
-            data-en="I'm interested in learning opportunities, internships and collaboration on development projects."
-            data-fr="Je suis intéressée par les opportunités d'apprentissage, les stages et la collaboration sur des projets de développement."
-          >
-            I'm interested in learning opportunities, internships and
-            collaboration on development projects.
-          </p>
-
-          <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">
-            ✉ Send Me an Email
-          </a>
-
-          <div class="contact-socials">
-            <a
-              href="https://github.com/Douaa-mh"
-              target="_blank"
-              rel="noopener noreferrer"
-              >GitHub</a
+            <p
+              data-fr="Je cherche mon premier stage en développement. Écrivez-moi : je réponds avec plaisir."
+              data-en="I'm looking for my first development internship. Write to me: I'm happy to reply."
             >
+              Je cherche mon premier stage en développement. Écrivez-moi : je
+              réponds avec plaisir.
+            </p>
 
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >LinkedIn</a
-            >
+            <div class="hero-buttons contact-buttons">
+              <a
+                href="mailto:dou3a7998@gmail.com"
+                class="btn btn-primary"
+                data-fr="Envoyer un email"
+                data-en="Send an email"
+              >
+                Envoyer un email
+              </a>
+              <a
+                href="cv/Douaa-Mahdhi-CV.pdf"
+                class="btn btn-outline"
+                download
+                data-fr="Télécharger mon CV"
+                data-en="Download my CV"
+              >
+                Télécharger mon CV
+              </a>
+            </div>
+
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:dou3a7998@gmail.com">dou3a7998@gmail.com</a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/douaa-douaa-855a1a451"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Douaa-mh"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+            </ul>
           </div>
         </div>
       </section>
@@ -442,14 +696,14 @@
     <footer class="footer">
       <p>
         © <span id="year"></span> Douaa Mahdhi.
-        <span data-en="All rights reserved." data-fr="Tous droits réservés.">
-          All rights reserved.
-        </span>
+        <span data-fr="Tous droits réservés." data-en="All rights reserved."
+          >Tous droits réservés.</span
+        >
       </p>
 
-      <a href="#home" data-en="Back to top ↑" data-fr="Retour en haut ↑">
-        Back to top ↑
-      </a>
+      <a href="#home" data-fr="Retour en haut" data-en="Back to top"
+        >Retour en haut</a
+      >
     </footer>
   </body>
 </html>
