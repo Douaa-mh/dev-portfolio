@@ -3,48 +3,453 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Developer Portfolio</title>
+
+    <meta
+      name="description"
+      content="Douaa Mahdhi - Computer Science Student and Aspiring Full-Stack Developer"
+    />
+
+    <title>Douaa Mahdhi | Developer Portfolio</title>
+
     <link rel="stylesheet" href="css/style.css" />
+
+    <script src="js/script.js" defer></script>
   </head>
+
   <body>
-    <header>
-      <h2>DevPortfolio</h2>
-      <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+    <!-- NAVBAR -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo"> D<span>.</span> </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" data-en="Home" data-fr="Accueil">Home</a></li>
+          <li><a href="#about" data-en="About" data-fr="À propos">About</a></li>
+          <li>
+            <a href="#skills" data-en="Skills" data-fr="Compétences">Skills</a>
+          </li>
+          <li>
+            <a href="#projects" data-en="Projects" data-fr="Projets"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#education" data-en="Education" data-fr="Formation"
+              >Education</a
+            >
+          </li>
+          <li>
+            <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+          </li>
+        </ul>
+
+        <button id="language-toggle" class="language-btn">FR</button>
       </nav>
     </header>
 
-    <section id="home">
-      <h1>Hello, I'm a Developer</h1>
-      <p>Welcome to my personal portfolio.</p>
-      <a href="#projects" class="btn">View My Projects</a>
-    </section>
+    <main>
+      <!-- HERO -->
+      <section class="hero container" id="home">
+        <div class="hero-content">
+          <p class="intro">
+            <span class="status-dot"></span>
+            <span
+              data-en="Welcome to my portfolio"
+              data-fr="Bienvenue sur mon portfolio"
+            >
+              Welcome to my portfolio
+            </span>
+          </p>
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>I am an IT student interested in Full-Stack Development.</p>
-    </section>
+          <h1>
+            <span data-en="Hello, I'm" data-fr="Bonjour, je suis">
+              Hello, I'm
+            </span>
+            <span class="gradient-text">Douaa Mahdhi</span>
+          </h1>
 
-    <section id="projects">
-      <h2>My Projects</h2>
-      <div class="project">
-        <h3>Dev Portfolio</h3>
-        <p>My personal developer portfolio.</p>
-      </div>
-    </section>
+          <h2
+            data-en="Aspiring Full-Stack Developer"
+            data-fr="Future développeuse Full-Stack"
+          >
+            Aspiring Full-Stack Developer
+          </h2>
 
-    <section id="contact">
-      <h2>Contact Me</h2>
-      <p>Email: your-email@example.com</p>
-    </section>
+          <p
+            class="hero-description"
+            data-en="I'm a Computer Science student passionate about web development, programming and building useful digital solutions."
+            data-fr="Je suis étudiante en informatique, passionnée par le développement web, la programmation et la création de solutions numériques utiles."
+          >
+            I'm a Computer Science student passionate about web development,
+            programming and building useful digital solutions.
+          </p>
 
-    <footer>
-      <p>© 2026 My Developer Portfolio</p>
+          <div class="hero-buttons">
+            <a
+              href="#projects"
+              class="btn btn-primary"
+              data-en="Explore My Projects"
+              data-fr="Découvrir mes projets"
+            >
+              Explore My Projects
+            </a>
+
+            <a
+              href="#contact"
+              class="btn btn-outline"
+              data-en="Contact Me"
+              data-fr="Me contacter"
+            >
+              Contact Me
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a
+              href="https://github.com/Douaa-mh"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="avatar">DM</div>
+          <h3>Douaa Mahdhi</h3>
+          <p
+            data-en="Computer Science Student"
+            data-fr="Étudiante en informatique"
+          >
+            Computer Science Student
+          </p>
+          <div class="card-line"></div>
+          <p class="card-location">📍 Gabès, Tunisia</p>
+          <p class="card-interest">💻 Full-Stack Development</p>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section container" id="about">
+        <div class="section-heading">
+          <span class="section-number">01 /</span>
+          <h2 data-en="About Me" data-fr="À propos de moi">About Me</h2>
+        </div>
+
+        <div class="about-content">
+          <div class="about-text">
+            <h3 data-en="A little about me" data-fr="Quelques mots sur moi">
+              A little about me
+            </h3>
+
+            <p
+              data-en="My name is Douaa Mahdhi. I'm a first-year Computer Science student at the Faculty of Sciences of Gabès, University of Gabès."
+              data-fr="Je m'appelle Douaa Mahdhi. Je suis étudiante en première année de licence en informatique à la Faculté des Sciences de Gabès, Université de Gabès."
+            >
+              My name is Douaa Mahdhi. I'm a first-year Computer Science student
+              at the Faculty of Sciences of Gabès, University of Gabès.
+            </p>
+
+            <p
+              data-en="I'm interested in Full-Stack Development and continuously improving my programming and problem-solving skills through practical projects."
+              data-fr="Je m'intéresse au développement Full-Stack et j'améliore continuellement mes compétences en programmation et en résolution de problèmes grâce à des projets pratiques."
+            >
+              I'm interested in Full-Stack Development and continuously
+              improving my programming and problem-solving skills through
+              practical projects.
+            </p>
+          </div>
+
+          <div class="about-info">
+            <div class="info-item">
+              <span>🎓</span>
+              <div>
+                <h4 data-en="Education" data-fr="Formation">Education</h4>
+                <p>Licence 1 - Computer Science</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>💻</span>
+              <div>
+                <h4 data-en="Specialization" data-fr="Spécialité">
+                  Specialization
+                </h4>
+                <p>Full-Stack Development</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span>🚀</span>
+              <div>
+                <h4 data-en="Goal" data-fr="Objectif">Goal</h4>
+                <p
+                  data-en="Learn, build and grow"
+                  data-fr="Apprendre, créer et progresser"
+                >
+                  Learn, build and grow
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section section-alt" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">02 /</span>
+            <h2 data-en="My Skills" data-fr="Mes compétences">My Skills</h2>
+          </div>
+
+          <p
+            class="section-description"
+            data-en="Technologies and tools I work with."
+            data-fr="Technologies et outils que j'utilise."
+          >
+            Technologies and tools I work with.
+          </p>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <span>🌐</span>
+              <h3>HTML5</h3>
+              <p>Web Structure</p>
+            </div>
+
+            <div class="skill-card">
+              <span>🎨</span>
+              <h3>CSS3</h3>
+              <p>Web Design</p>
+            </div>
+
+            <div class="skill-card">
+              <span>⚡</span>
+              <h3>JavaScript</h3>
+              <p>Web Interactivity</p>
+            </div>
+
+            <div class="skill-card">
+              <span>🐍</span>
+              <h3>Python</h3>
+              <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+              <span>💻</span>
+              <h3>C</h3>
+              <p>Programming</p>
+            </div>
+
+            <div class="skill-card">
+              <span>🐘</span>
+              <h3>PHP</h3>
+              <p>Backend Development</p>
+            </div>
+
+            <div class="skill-card">
+              <span>🗄️</span>
+              <h3>SQL / MySQL</h3>
+              <p>Database Management</p>
+            </div>
+
+            <div class="skill-card">
+              <span>🔧</span>
+              <h3>Git & GitHub</h3>
+              <p>Version Control</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section container" id="projects">
+        <div class="section-heading">
+          <span class="section-number">03 /</span>
+          <h2 data-en="My Projects" data-fr="Mes projets">My Projects</h2>
+        </div>
+
+        <p
+          class="section-description"
+          data-en="Some projects I have worked on."
+          data-fr="Quelques projets sur lesquels j'ai travaillé."
+        >
+          Some projects I have worked on.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-icon">📚</span>
+              <span class="project-type">01</span>
+            </div>
+
+            <h3>StudyFlow</h3>
+
+            <p
+              data-en="A student productivity platform designed to organize study tasks, schedules and learning activities."
+              data-fr="Une plateforme de productivité étudiante conçue pour organiser les tâches, les horaires et les activités d'apprentissage."
+            >
+              A student productivity platform designed to organize study tasks,
+              schedules and learning activities.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <a
+              href="https://github.com/Douaa-mh/studyflow-planner"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              data-en="View on GitHub ↗"
+              data-fr="Voir sur GitHub ↗"
+            >
+              View on GitHub ↗
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-icon">💻</span>
+              <span class="project-type">02</span>
+            </div>
+
+            <h3>Dev Portfolio</h3>
+
+            <p
+              data-en="My personal portfolio website presenting my profile, technical skills and development projects."
+              data-fr="Mon portfolio personnel présentant mon profil, mes compétences techniques et mes projets de développement."
+            >
+              My personal portfolio website presenting my profile, technical
+              skills and development projects.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <a
+              href="https://github.com/Douaa-mh/dev-portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link"
+              data-en="View on GitHub ↗"
+              data-fr="Voir sur GitHub ↗"
+            >
+              View on GitHub ↗
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section section-alt" id="education">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">04 /</span>
+            <h2 data-en="Education" data-fr="Formation">Education</h2>
+          </div>
+
+          <div class="education-card">
+            <span class="education-icon">🎓</span>
+
+            <div>
+              <span class="education-date">2026 - Present</span>
+
+              <h3
+                data-en="Bachelor's Degree in Computer Science"
+                data-fr="Licence en Informatique"
+              >
+                Bachelor's Degree in Computer Science
+              </h3>
+
+              <p>Faculty of Sciences of Gabès</p>
+              <p>University of Gabès - Tunisia</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section container" id="contact">
+        <div class="section-heading">
+          <span class="section-number">05 /</span>
+          <h2 data-en="Get In Touch" data-fr="Me contacter">Get In Touch</h2>
+        </div>
+
+        <div class="contact-box">
+          <h3 data-en="Let's work together!" data-fr="Travaillons ensemble !">
+            Let's work together!
+          </h3>
+
+          <p
+            data-en="I'm interested in learning opportunities, internships and collaboration on development projects."
+            data-fr="Je suis intéressée par les opportunités d'apprentissage, les stages et la collaboration sur des projets de développement."
+          >
+            I'm interested in learning opportunities, internships and
+            collaboration on development projects.
+          </p>
+
+          <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">
+            ✉ Send Me an Email
+          </a>
+
+          <div class="contact-socials">
+            <a
+              href="https://github.com/Douaa-mh"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>
+        © <span id="year"></span> Douaa Mahdhi.
+        <span data-en="All rights reserved." data-fr="Tous droits réservés.">
+          All rights reserved.
+        </span>
+      </p>
+
+      <a href="#home" data-en="Back to top ↑" data-fr="Retour en haut ↑">
+        Back to top ↑
+      </a>
     </footer>
-
-    <script src="js/script.js"></script>
   </body>
 </html>
